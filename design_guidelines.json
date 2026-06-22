@@ -1,0 +1,113 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Luxury - Moody Cinematic with Industrial Neon Noir twist)",
+  "colors": {
+    "background": "#040404",
+    "surface": "#121212",
+    "surface_elevated": "#1E1E1E",
+    "primary_accent": "#CCFF00",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "#27272A",
+    "overlay": "rgba(4, 4, 4, 0.85)"
+  },
+  "typography": {
+    "headings": "Cabinet Grotesk",
+    "body": "Outfit",
+    "mono": "JetBrains Mono",
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter font-bold uppercase",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-semibold uppercase",
+      "h3": "text-xl sm:text-2xl font-medium",
+      "body": "text-base leading-relaxed text-zinc-400",
+      "labels": "text-xs tracking-[0.2em] uppercase font-mono text-zinc-500"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Industrial chic bento grids, structural technical lines, asymmetrical balance.",
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32",
+    "card_padding": "p-8 md:p-12",
+    "grid_modes": {
+      "ventures": "grid-cols-1 md:grid-cols-2 gap-8",
+      "why_hire_me": "grid-cols-1 md:grid-cols-3 gap-6",
+      "points_of_interest": "grid-cols-2 md:grid-cols-3 gap-4"
+    }
+  },
+  "components": {
+    "hero": {
+      "style": "Poster-style typography, abstract neon light glow blended with concrete texture. Massive name headline. Include status pill.",
+      "testid": "hero-section"
+    },
+    "status_pill": {
+      "style": "rounded-full border border-zinc-800 bg-zinc-900/50 px-4 py-1.5 flex items-center gap-2 text-xs font-mono uppercase tracking-widest. Include a glowing neon green dot (w-2 h-2 rounded-full bg-[#CCFF00] shadow-[0_0_8px_#CCFF00]).",
+      "testid": "status-pill"
+    },
+    "cards": {
+      "style": "Flat background (#121212), 1px solid border (#27272A), sharp corners (rounded-none). Hover: border changes to #CCFF00/50 and very subtle neon inner glow.",
+      "testid": "content-card"
+    },
+    "buttons": {
+      "primary": "bg-[#CCFF00] text-black font-bold rounded-none px-6 py-3 hover:bg-[#B3E600] transition-colors uppercase tracking-widest text-sm font-mono",
+      "secondary": "border border-zinc-700 bg-transparent text-white rounded-none px-6 py-3 hover:border-[#CCFF00] hover:text-[#CCFF00] transition-colors uppercase tracking-widest text-sm font-mono",
+      "testid": "cta-button"
+    },
+    "marquee": {
+      "style": "Kinetic texture: Editorial ribbon with JetBrains Mono, separated by neon asterisks (*). Very slow smooth drift.",
+      "testid": "skills-marquee"
+    },
+    "skills_tags": {
+      "style": "border border-zinc-800 bg-zinc-900/50 px-3 py-1 text-sm font-mono text-zinc-300 hover:border-[#CCFF00]/50 hover:text-[#CCFF00] transition-colors cursor-default",
+      "testid": "skill-tag"
+    },
+    "timeline": {
+      "style": "Left border 1px solid zinc-800. Nodes are small squares. Content expands on click (use Accordion pattern).",
+      "testid": "career-timeline"
+    },
+    "navigation": {
+      "style": "Sticky top, backdrop-blur-xl bg-[#040404]/80, 1px bottom border border-white/5. Links should be text-sm font-mono uppercase tracking-widest.",
+      "testid": "main-nav"
+    },
+    "contact_form": {
+      "style": "Input fields with transparent backgrounds, 1px bottom border only (border-zinc-700), focus:border-[#CCFF00], focus:ring-0. No rounded corners.",
+      "testid": "contact-form"
+    }
+  },
+  "motion": {
+    "hover": "Fast, precise micro-interactions (0.15s ease).",
+    "reveal": "Staggered fade-up for lists/grids using Framer Motion.",
+    "parallax": "Subtle parallax on abstract background textures using lenis for smooth scroll."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwZGFyayUyMGNvbmNyZXRlJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODIxNjc4ODZ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Dark industrial textured background (concrete) for Hero and Contact section backgrounds. Apply heavy black/80 overlay.",
+        "category": "background"
+      },
+      {
+        "url": "https://images.pexels.com/photos/16707924/pexels-photo-16707924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Neon green abstract light trails for hero glow or accent imagery behind abstract shapes.",
+        "category": "hero_accent"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1543852942-5074cb5a8bbf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxwZXJ0aCUyMGNpdHklMjBuaWdodCUyMHNreWxpbmV8ZW58MHx8fHwxNzgyMTY3ODg1fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Perth night skyline for Contact footer context or About section image.",
+        "category": "location_context"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use pure HTML+Tailwind for layout structure (bento grids, asymmetrical balance).",
+    "Ensure 'Cabinet Grotesk' is used for all Headings, 'Outfit' for body text, and 'JetBrains Mono' for technical micro-copy.",
+    "Implement the 'Why Hire Me' and 'Ventures' sections using CSS Grid (Bento/Control Room pattern). Use strict borders and sharp corners.",
+    "Ensure the hero has a subtle dark abstract background (use the provided concrete/neon images with heavy overlay bg-black/85).",
+    "For animated stat counters, use framer-motion or react-countup.",
+    "Implement the marquee with react-fast-marquee.",
+    "Avoid generic border-radius. Use 'rounded-none' for cards and buttons to maintain the 'Industrial' feel.",
+    "All interactive elements must have data-testid attributes (e.g. data-testid='contact-submit-button').",
+    "Ensure contrast ratios are met. The neon green (#CCFF00) should strictly be used for small accents, hover states, and primary CTA buttons.",
+    "Install and use phosphor-icons or lucide-react for technical iconography.",
+    "The 'Skills' tag clusters should feel like technical terminal output labels."
+  ]
+}

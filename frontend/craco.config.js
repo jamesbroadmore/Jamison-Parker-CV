@@ -61,6 +61,37 @@ let webpackConfig = {
 };
 
 webpackConfig.devServer = (devServerConfig) => {
+  // webpack-dev-server v5 removed onBeforeSetupMiddleware/onAfterSetupMiddleware.
+  // Migrate CRA's v4-style hooks into the v5 setupMiddlewares API.
+  const beforeHook = devServerConfig.onBeforeSetupMiddleware;
+  const afterHook = devServerConfig.onAfterSetupMiddleware;
+  if (beforeHook || afterHook) {
+    delete devServerConfig.onBeforeSetupMiddleware;
+    delete devServerConfig.onAfterSetupMiddleware;
+    const prevSetup = devServerConfig.setupMiddlewares;
+    devServerConfig.setupMiddlewares = (middlewares, devServer) => {
+      if (beforeHook) beforeHook(devServer);
+      if (typeof prevSetup === "function") middlewares = prevSetup(middlewares, devServer);
+      if (afterHook) afterHook(devServer);
+      return middlewares;
+    };
+  }
+  if (devServerConfig.allowedHosts === undefined || devServerConfig.allowedHosts === "all") {
+    devServerConfig.allowedHosts = "all";
+  }
+  // v5 replaced `https`/`http2` booleans with a `server` descriptor.
+  if (devServerConfig.https !== undefined) {
+    const httpsVal = devServerConfig.https;
+    delete devServerConfig.https;
+    delete devServerConfig.http2;
+    if (httpsVal) {
+      devServerConfig.server = {
+        type: "https",
+        options: typeof httpsVal === "object" ? httpsVal : {},
+      };
+    }
+  }
+
   // Add health check endpoints if enabled
   if (config.enableHealthCheck && setupHealthEndpoints && healthPluginInstance) {
     const originalSetupMiddlewares = devServerConfig.setupMiddlewares;

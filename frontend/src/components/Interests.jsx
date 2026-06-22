@@ -1,0 +1,30 @@
+import { Reveal, SectionLabel } from "@/components/Reveal";
+import { INTERESTS } from "@/data/content";
+
+export const Interests = () => {
+  return (
+    <section className="px-6 md:px-12 lg:px-24 py-24 md:py-32 bg-surface/40" data-testid="interests-section">
+      <SectionLabel index="06" testid="label-interests">Points of Interest</SectionLabel>
+
+      <Reveal>
+        <h2 className="font-display font-bold uppercase tracking-tighter text-4xl sm:text-5xl lg:text-6xl text-white max-w-3xl leading-[0.95]">
+          The person beyond the brief.
+        </h2>
+      </Reveal>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-hairline mt-14 border border-hairline">
+        {INTERESTS.map((it, i) => (
+          <Reveal key={it.title} delay={(i % 3) * 0.07}>
+            <div className="group bg-surface h-full p-8 hover:bg-surface2 transition-colors duration-200" data-testid={`interest-${i}`}>
+              <h3 className="font-display text-xl text-white mb-3 flex items-center gap-2">
+                <span className="text-accent text-sm group-hover:translate-x-1 transition-transform">→</span>
+                {it.title}
+              </h3>
+              <p className="font-body text-zinc-400 text-[15px] leading-relaxed">{it.body}</p>
+            </div>
+          </Reveal>
+        ))}
+      </div>
+    </section>
+  );
+};

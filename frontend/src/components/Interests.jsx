@@ -1,6 +1,9 @@
 import { Reveal, SectionLabel } from "@/components/Reveal";
 import { INTERESTS, NEONS } from "@/data/content";
 import { BrandText } from "@/components/Brand";
+import { Globe, Cpu, FlaskConical, Disc3, AudioWaveform, Boxes } from "lucide-react";
+
+const ICONS = [Globe, Cpu, FlaskConical, Disc3, AudioWaveform, Boxes];
 
 export const Interests = () => {
   return (
@@ -14,17 +17,19 @@ export const Interests = () => {
       </Reveal>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-hairline mt-14 border border-hairline">
-        {INTERESTS.map((it, i) => (
-          <Reveal key={it.title} delay={(i % 3) * 0.07}>
-            <div className="group bg-surface h-full p-8 hover:bg-surface2 transition-[transform,background-color] duration-200 hover:-translate-y-1" data-testid={`interest-${i}`}>
-              <h3 className="font-display text-xl text-white mb-3 flex items-center gap-2">
-                <span className="text-sm group-hover:translate-x-1 transition-transform" style={{ color: NEONS[i % NEONS.length] }}>→</span>
-                {it.title}
-              </h3>
-              <p className="font-body text-zinc-400 text-[15px] leading-relaxed"><BrandText>{it.body}</BrandText></p>
-            </div>
-          </Reveal>
-        ))}
+        {INTERESTS.map((it, i) => {
+          const Icon = ICONS[i];
+          const c = NEONS[i % NEONS.length];
+          return (
+            <Reveal key={it.title} delay={(i % 3) * 0.07}>
+              <div className="group bg-surface h-full p-8 hover:bg-surface2 transition-[transform,background-color] duration-200 hover:-translate-y-1" data-testid={`interest-${i}`}>
+                <Icon size={26} strokeWidth={1.6} className="mb-4 group-hover:scale-110 transition-transform" style={{ color: c }} />
+                <h3 className="font-display text-xl text-white mb-2">{it.title}</h3>
+                <p className="font-body text-zinc-400 text-[15px] leading-relaxed"><BrandText>{it.body}</BrandText></p>
+              </div>
+            </Reveal>
+          );
+        })}
       </div>
     </section>
   );

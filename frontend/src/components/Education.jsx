@@ -6,7 +6,7 @@ const ORANGE = "#ff7a00";
 
 export const Education = () => {
   return (
-    <section id="education" className="px-6 md:px-12 lg:px-24 py-24 md:py-32" data-testid="education-section">
+    <section id="education" className="px-6 md:px-12 lg:px-24 py-24 md:py-32 bg-dotgrid" data-testid="education-section">
       <SectionLabel index="05" testid="label-education" color={ORANGE}>Education</SectionLabel>
 
       <Reveal>

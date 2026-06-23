@@ -5,7 +5,7 @@ import { ArrowRight, Download, Loader2 } from "lucide-react";
 import { Reveal, SectionLabel } from "@/components/Reveal";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
-const SKYLINE = "https://images.unsplash.com/photo-1543852942-5074cb5a8bbf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxwZXJ0aCUyMGNpdHklMjBuaWdodCUyMHNreWxpbmV8ZW58MHx8fHwxNzgyMTY3ODg1fDA&ixlib=rb-4.1.0&q=85";
+const SKYLINE = "https://static.prod-images.emergentagent.com/jobs/98d6ffe0-1cd6-4ecf-987b-e5dcc0305f7d/images/f00f2f6b881406974421a21078f29965765c8d8ac3e46685b85c26da7971676d.png";
 
 export const Contact = () => {
   const [form, setForm] = useState({ name: "", email: "", company: "", message: "" });
@@ -34,7 +34,7 @@ export const Contact = () => {
   return (
     <section id="contact" className="relative px-6 md:px-12 lg:px-24 py-24 md:py-32 overflow-hidden" data-testid="contact-section">
       <div className="absolute inset-0 -z-10">
-        <img src={SKYLINE} alt="" className="w-full h-full object-cover opacity-[0.12]" />
+        <img src={SKYLINE} alt="" className="w-full h-full object-cover opacity-[0.20]" />
         <div className="absolute inset-0 bg-ink/90" />
         <div
           className="absolute bottom-0 left-1/4 w-[40rem] h-[40rem] rounded-full blur-[150px] opacity-[0.13]"

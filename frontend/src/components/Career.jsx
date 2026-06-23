@@ -10,7 +10,13 @@ export const Career = () => {
   const [open, setOpen] = useState(0);
 
   return (
-    <section id="career" className="px-6 md:px-12 lg:px-24 py-24 md:py-32 bg-surface/40" data-testid="career-section">
+    <section id="career" className="relative overflow-hidden px-6 md:px-12 lg:px-24 py-24 md:py-32 bg-surface/40" data-testid="career-section">
+      <img
+        src="https://static.prod-images.emergentagent.com/jobs/98d6ffe0-1cd6-4ecf-987b-e5dcc0305f7d/images/ef31fc16924d84388a8ae272364f94f41216b66f7d084dc2b1d573b03eb7ed60.png"
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none select-none absolute -top-8 right-0 w-[26rem] max-w-[42vw] opacity-[0.12] animate-floaty hidden md:block"
+      />
       <SectionLabel index="02" testid="label-career" color={CYAN}>Career</SectionLabel>
 
       <Reveal>

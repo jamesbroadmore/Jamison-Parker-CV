@@ -3,6 +3,7 @@ import { ArrowRight, ArrowDown } from "lucide-react";
 import { BrandText } from "@/components/Brand";
 
 const CONCRETE = "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwZGFyayUyMGNvbmNyZXRlJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODIxNjc4ODZ8MA&ixlib=rb-4.1.0&q=85";
+const HERO_FIGURE = "https://static.prod-images.emergentagent.com/jobs/98d6ffe0-1cd6-4ecf-987b-e5dcc0305f7d/images/c4761360ef1a8d8d873f1f9194548a293fab279fc3b5463e01cfa9085ab96e93.png";
 
 export const Hero = () => {
   return (
@@ -30,7 +31,8 @@ export const Hero = () => {
         />
       </div>
 
-      <div className="px-6 md:px-12 lg:px-24 w-full pt-28 pb-20">
+      <div className="px-6 md:px-12 lg:px-24 w-full pt-28 pb-20 grid lg:grid-cols-[1.15fr_0.85fr] gap-10 lg:gap-16 items-center">
+        <div className="relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -105,6 +107,24 @@ export const Hero = () => {
           >
             View Career
           </a>
+        </motion.div>
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+          className="relative hidden lg:block"
+        >
+          <div
+            className="absolute inset-0 blur-[90px] opacity-40 animate-floaty"
+            style={{ background: "radial-gradient(circle at 50% 40%, rgba(0,240,255,0.45), transparent 60%)" }}
+          />
+          <img
+            src={HERO_FIGURE}
+            alt="Neon wireframe figure representing brand strategy meeting engineering"
+            className="relative w-full max-w-[440px] mx-auto object-contain drop-shadow-[0_0_45px_rgba(0,240,255,0.25)]"
+          />
         </motion.div>
       </div>
 

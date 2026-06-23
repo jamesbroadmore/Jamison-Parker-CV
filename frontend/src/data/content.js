@@ -53,6 +53,7 @@ export const CAREER = [
   {
     period: "2010 — Present",
     org: "cdxi ventures",
+    brand: true,
     role: "Brand Principal",
     place: "Perth, WA",
     points: [
@@ -66,6 +67,7 @@ export const CAREER = [
   {
     period: "2011 — 2016",
     org: "It Gets Better Australia",
+    logo: "itgetsbetter.org",
     role: "Chief Executive & Board Member",
     place: "Perth, WA · National",
     points: [
@@ -122,17 +124,19 @@ export const OWNED_VENTURES = [
   },
   {
     tag: "Creator Economy Platform",
-    name: "flesh sesh",
+    name: "fleshsesh",
     body: "Adult creator ecosystem built on multi-agent AI infrastructure. Creator OS for tooling and automation, Academy for education, full content delivery stack.",
   },
   {
     tag: "Lifestyle Group",
     name: "fourtee2",
-    body: "Perth-rooted multi-brand lifestyle group across travel and music — fourtee2travel (Travel Tech) and 4[music]2 (Music).",
+    body: "Perth-rooted multi-brand lifestyle group spanning digital, travel, music, and community.",
+    subs: ["fourtee2digital", "fourtee2travel", "4music2", "4you2"],
   },
   {
     tag: "NFP · Social Movement",
     name: "It Gets Better Australia",
+    logo: "itgetsbetter.org",
     body: "Australian affiliate of Dan Savage's global It Gets Better Project. Nationally registered ACNC charity (2011–2016). BT Financial Group sponsor. Chapters across Perth, Melbourne, Newcastle, and Murdoch University.",
   },
 ];
@@ -164,24 +168,27 @@ export const EDUCATION = [
   {
     kind: "Undergraduate",
     school: "Murdoch University",
+    logo: "murdoch.edu.au",
     detail: "Bachelor of Mass Communication",
     sub: "Major: Public Relations · Minor: Political Science · Minor: Journalism",
   },
   {
     kind: "Post-Secondary",
     school: "Murdoch Institute of Technology",
+    logo: "murdochuniversity.edu.au",
     detail: "93 TER",
     sub: "Perth, Western Australia · Alumni",
   },
   {
     kind: "Secondary",
     school: "Rossmoyne Senior High School",
+    logo: "rossmoyneshs.wa.edu.au",
     detail: "Alumni",
     sub: "Perth, Western Australia",
   },
   {
     kind: "Self-Directed",
-    school: "Age 12 — Ongoing",
+    school: "Self-Taught · Ongoing",
     detail: "Software Engineering",
     sub: "Decades of self-directed mastery in software, protocols, and infrastructure",
   },
@@ -192,7 +199,7 @@ export const INTERESTS = [
   { title: "Hardware & EV", body: "High-performance EV modification, firmware patching, off-grid solar power autonomy." },
   { title: "Analytical Precision", body: "Archimedes density testing for asset verification. Scientific rigour applied across domains." },
   { title: "Nightlife & Culture", body: "Nightclub operations and lifestyle consulting — audience psychology at human scale." },
-  { title: "Music Production", body: "Sound, culture, and sonic identity through the 4[music]2 arm of fourtee2." },
+  { title: "Music Production", body: "Sound, culture, and sonic identity through the 4music2 arm of fourtee2." },
   { title: "Polymathic Builder", body: "Secure messaging → plumbing → AI cinema. First-principles wherever the problem lands." },
 ];
 
@@ -201,3 +208,5 @@ export const MARQUEE_TAGS = [
   "NFP Leadership", "Neon Noir UI", "Supabase", "Prompt Engineering", "Zero-Trust Mesh",
   "Creator Economy", "EV Hardware", "Public Relations", "NDIS Compliance",
 ];
+
+export const NEONS = ["#ccff00", "#00f0ff", "#ff2e97", "#b026ff", "#ff7a00"];

@@ -1,4 +1,5 @@
 import { Nav } from "@/components/Nav";
+import { ScrollProgress } from "@/components/Reveal";
 import { Hero } from "@/components/Hero";
 import { Stats } from "@/components/Stats";
 import { WhyHire } from "@/components/WhyHire";
@@ -14,6 +15,7 @@ import { Footer } from "@/components/Footer";
 export default function Landing() {
   return (
     <main className="bg-ink min-h-screen font-body text-white" data-testid="landing-page">
+      <ScrollProgress />
       <Nav />
       <Hero />
       <Stats />

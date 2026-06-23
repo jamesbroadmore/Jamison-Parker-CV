@@ -1,5 +1,5 @@
 import { Reveal, SectionLabel } from "@/components/Reveal";
-import { REASONS } from "@/data/content";
+import { REASONS, NEONS } from "@/data/content";
 
 export const WhyHire = () => {
   return (
@@ -17,10 +17,10 @@ export const WhyHire = () => {
           <Reveal key={r.n} delay={(i % 3) * 0.08}>
             <div
               data-testid={`reason-card-${r.n}`}
-              className="group relative bg-surface h-full p-8 md:p-10 hover:bg-surface2 transition-colors duration-200"
+              className="group relative bg-surface h-full p-8 md:p-10 hover:bg-surface2 transition-[transform,background-color] duration-200 hover:-translate-y-1"
             >
-              <span className="font-mono text-accent text-sm">{r.n}</span>
-              <span className="absolute top-8 right-8 md:right-10 h-px w-0 group-hover:w-10 bg-accent transition-all duration-300" />
+              <span className="font-mono text-sm" style={{ color: NEONS[i % NEONS.length] }}>{r.n}</span>
+              <span className="absolute top-8 right-8 md:right-10 h-px w-0 group-hover:w-10 transition-all duration-300" style={{ background: NEONS[i % NEONS.length] }} />
               <h3 className="font-display text-2xl text-white mt-6 mb-4">{r.title}</h3>
               <p className="font-body text-zinc-400 leading-relaxed text-[15px]">{r.body}</p>
             </div>

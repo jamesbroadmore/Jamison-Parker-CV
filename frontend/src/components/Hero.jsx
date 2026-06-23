@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowDown } from "lucide-react";
+import { BrandText } from "@/components/Brand";
 
 const CONCRETE = "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwZGFyayUyMGNvbmNyZXRlJTIwdGV4dHVyZXxlbnwwfHx8fDE3ODIxNjc4ODZ8MA&ixlib=rb-4.1.0&q=85";
 
@@ -18,6 +19,14 @@ export const Hero = () => {
         <div
           className="absolute -top-40 -right-40 w-[55rem] h-[55rem] rounded-full blur-[160px] opacity-20"
           style={{ background: "radial-gradient(circle, #ccff00 0%, transparent 65%)" }}
+        />
+        <div
+          className="absolute bottom-0 -left-40 w-[42rem] h-[42rem] rounded-full blur-[150px] opacity-[0.16] animate-floaty"
+          style={{ background: "radial-gradient(circle, #00f0ff 0%, transparent 65%)" }}
+        />
+        <div
+          className="absolute top-1/3 right-1/4 w-[30rem] h-[30rem] rounded-full blur-[140px] opacity-[0.10] animate-floaty"
+          style={{ background: "radial-gradient(circle, #ff2e97 0%, transparent 65%)", animationDelay: "2s" }}
         />
       </div>
 
@@ -43,7 +52,7 @@ export const Hero = () => {
         >
           Jamison
           <br />
-          <span className="text-accent">Parker</span>
+          <span className="text-neon-flow">Parker</span>
         </motion.h1>
 
         <motion.p
@@ -52,7 +61,7 @@ export const Hero = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="font-mono text-[11px] sm:text-xs tracking-[0.25em] uppercase text-zinc-500 mt-8"
         >
-          Brand Principal · cdxi ventures · Perth WA
+          <BrandText>Brand Principal · cdxi ventures · Perth WA</BrandText>
         </motion.p>
 
         <motion.p

@@ -5,7 +5,7 @@ module.exports = {
     theme: {
         extend: {
             fontFamily: {
-                display: ['Cabinet Grotesk', 'sans-serif'],
+                display: ['Clash Display', 'sans-serif'],
                 body: ['Outfit', 'sans-serif'],
                 mono: ['JetBrains Mono', 'monospace'],
             },
@@ -15,6 +15,13 @@ module.exports = {
                 surface2: '#1e1e1e',
                 accent: '#ccff00',
                 hairline: '#27272a',
+                neon: {
+                    lime: '#ccff00',
+                    cyan: '#00f0ff',
+                    magenta: '#ff2e97',
+                    violet: '#b026ff',
+                    orange: '#ff7a00',
+                },
             },
             keyframes: {
                 'accordion-down': { from: { height: '0' }, to: { height: 'var(--radix-accordion-content-height)' } },

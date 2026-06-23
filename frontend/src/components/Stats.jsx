@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { STATS } from "@/data/content";
+import { STATS, NEONS } from "@/data/content";
 
 const Counter = ({ value, suffix }) => {
   const [n, setN] = useState(0);
@@ -48,7 +48,10 @@ export const Stats = () => {
             data-testid={`stat-${i}`}
             className={`px-2 py-6 lg:py-2 ${i !== 0 ? "lg:border-l border-hairline lg:pl-10" : ""}`}
           >
-            <div className="font-display font-bold text-5xl sm:text-6xl text-white tracking-tighter">
+            <div
+              className="font-display font-bold text-5xl sm:text-6xl tracking-tighter transition-transform duration-300 hover:scale-105"
+              style={{ color: NEONS[i % NEONS.length], textShadow: `0 0 26px ${NEONS[i % NEONS.length]}55` }}
+            >
               <Counter value={s.value} suffix={s.suffix} />
             </div>
             <div className="font-mono text-[11px] tracking-[0.2em] uppercase text-zinc-500 mt-3">

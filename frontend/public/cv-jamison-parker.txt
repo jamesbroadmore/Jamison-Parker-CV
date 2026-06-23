@@ -1,19 +1,76 @@
 JAMISON PARKER
-Brand Principal · cdxi ventures · Perth, WA, Australia
-Open to strategic roles, executive partnerships, advisory, and venture collaboration.
+Brand Principal — cdxi ventures
+Perth, WA, Australia (operating globally)
+Open to: strategic roles, executive partnerships, advisory, and venture collaboration
 
+================================================================
 SUMMARY
-Brand strategy. Technical architecture. One person. A decade-plus building things that cut
-through — from founding Australia's LGBTI youth charity and headlining events at ARQ Sydney,
-to shipping AI-integrated platforms and zero-trust communications infrastructure.
+================================================================
+Brand strategy and full-stack technical architecture in a single operator.
+A decade-plus building brands, AI-integrated platforms, and zero-trust
+communications infrastructure. Founder of It Gets Better Australia. Equally
+fluent with boards, engineers, press, and creative directors.
 
+================================================================
+CORE SKILLS
+================================================================
+Brand & Strategy: Brand Architecture, PR & Communications, Go-to-Market,
+  Technical Documentation, Investor Presentations, Fundraising & Sponsorship
+Development: React 18 + Vite, Next.js, TypeScript, Node.js, Supabase,
+  Tailwind CSS, Vercel, SaaS Architecture
+AI & Automation: Anthropic Claude API, Multi-Agent Systems, Prompt Engineering,
+  LLM Integration, Agentic Workflows
+Security & Infrastructure: Signal Protocol, Zero-Trust Mesh, E2E Encryption,
+  Privacy-First Engineering, NDIS Compliance
+Leadership & Ops: Technical Project Management, Executive Leadership,
+  NFP Governance, National Campaigns, Stakeholder Communications
+
+================================================================
 EXPERIENCE
-cdxi ventures — Brand Principal (2010 — Present), Perth WA
-It Gets Better Australia — Chief Executive & Board Member (2011 — 2016)
+================================================================
+cdxi ventures — Brand Principal
+2010 – Present | Perth, WA
+- Boutique brand and technical studio: strategy, identity, and full-stack
+  product delivery across health tech, fintech, creator economy, and hardware.
+- Architects AI-integrated applications via Anthropic Claude with custom
+  multi-agent workflows and structured prompt engineering.
+- Privacy-first infrastructure: Signal Protocol E2E encryption, stateless
+  relay mesh, zero-trust communications architecture.
+- Full-lifecycle delivery across React, Next.js, Node.js, Supabase, and Vercel.
 
+It Gets Better Australia — Chief Executive & Board Member
+2011 – 2016 | Perth, WA (National)
+- Founded and led Australia's affiliate of the global It Gets Better Project;
+  registered as a national charity with the ACNC in 2011.
+- Secured BT Financial Group as major corporate sponsor (May 2014).
+- Established chapters across Perth, Melbourne, Newcastle, and Murdoch University.
+- Produced 'It Gets Better Live' at ARQ Nightclub, Sydney (May 2015).
+
+Vantage Lifestyle Consulting — Founder
+Founded at age 19 | Perth, WA
+- Lifestyle and brand consultancy: positioning, audience strategy, and
+  experience design for nightlife, hospitality, and emerging talent.
+
+Vogue Events — Founder (first business)
+Founded at age 16 | Perth, WA
+- Events production, promotion, and live brand experiences.
+
+================================================================
 EDUCATION
+================================================================
 Murdoch University — Bachelor of Mass Communication
-Major: Public Relations · Minors: Political Science & Journalism
+  Major: Public Relations | Minors: Political Science & Journalism
+Murdoch Institute of Technology — 93 TER
+Rossmoyne Senior High School — Perth, Western Australia
 
+================================================================
+VENTURES & BRANDS
+================================================================
+Owned: cdxi, fleshsesh, fourtee2 (fourtee2digital, fourtee2travel, 4music2, 4you2),
+  It Gets Better Australia
+Client builds: NDIS & Aged Care SaaS, Xenon Messenger, CINEVO, Influencer Management
+
+================================================================
 CONTACT
-Perth, WA, AU — operating globally.
+================================================================
+Perth, WA, Australia — operating globally.

@@ -23,8 +23,8 @@ export const Nav = () => {
     >
       <div className="px-6 md:px-12 lg:px-24">
         <div className="flex items-center justify-between h-16 md:h-20">
-          <a href="#top" data-testid="nav-logo" className="font-mono text-accent text-lg font-semibold tracking-tight">
-            cdxi<span className="text-white">.</span>
+          <a href="#top" data-testid="nav-logo" className="text-accent text-2xl tracking-tight">
+            <span className="font-brand">cdxi</span><span className="text-white">.</span>
           </a>
 
           <nav className="hidden md:flex items-center gap-8">

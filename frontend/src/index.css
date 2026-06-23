@@ -1,5 +1,5 @@
-@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,700,500,400&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Righteous&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -50,7 +50,7 @@ body {
 
 @layer utilities {
     .font-display {
-        font-family: 'Cabinet Grotesk', sans-serif;
+        font-family: 'Clash Display', sans-serif;
     }
     .font-body {
         font-family: 'Outfit', sans-serif;
@@ -86,3 +86,31 @@ body {
     from { opacity: 0; transform: translateY(24px); }
     to { opacity: 1; transform: translateY(0); }
 }
+
+/* Brand wordmark font */
+.font-brand {
+    font-family: 'Righteous', cursive;
+    letter-spacing: 0.01em;
+}
+
+/* Animated multi-neon gradient text */
+@keyframes hueShift {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+.text-neon-flow {
+    background: linear-gradient(90deg, #ccff00, #00f0ff, #ff2e97, #b026ff, #ccff00);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: hueShift 8s linear infinite;
+}
+
+/* Floating neon orbs */
+@keyframes floaty {
+    0%, 100% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-22px) translateX(14px); }
+}
+.animate-floaty { animation: floaty 10s ease-in-out infinite; }

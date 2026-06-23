@@ -5,10 +5,10 @@ export const Footer = () => {
         <div>
           <div className="font-display font-bold text-xl text-white tracking-tight">JAMISON PARKER</div>
           <div className="font-mono text-[11px] tracking-[0.18em] uppercase text-zinc-600 mt-2">
-            Brand Principal · cdxi ventures · Perth WA · 2026
+            Brand Principal · <span className="font-brand normal-case tracking-normal text-zinc-400">cdxi</span> ventures · Perth WA · 2026
           </div>
         </div>
-        <div className="font-mono text-accent text-lg font-semibold">cdxi<span className="text-white">.</span></div>
+        <div className="text-accent text-2xl"><span className="font-brand">cdxi</span><span className="text-white">.</span></div>
       </div>
     </footer>
   );

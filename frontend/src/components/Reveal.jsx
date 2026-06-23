@@ -1,4 +1,16 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useSpring } from "framer-motion";
+
+export const ScrollProgress = () => {
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 30, mass: 0.3 });
+  return (
+    <motion.div
+      style={{ scaleX }}
+      data-testid="scroll-progress"
+      className="fixed top-0 left-0 right-0 h-[2px] z-[60] origin-left bg-gradient-to-r from-[#ccff00] via-[#00f0ff] to-[#ff2e97]"
+    />
+  );
+};
 
 export const Reveal = ({ children, delay = 0, className = "", y = 26 }) => (
   <motion.div
@@ -12,10 +24,17 @@ export const Reveal = ({ children, delay = 0, className = "", y = 26 }) => (
   </motion.div>
 );
 
-export const SectionLabel = ({ index, children, testid }) => (
+export const SectionLabel = ({ index, children, testid, color = "#ccff00" }) => (
   <div className="flex items-center gap-4 mb-10 md:mb-14" data-testid={testid}>
-    <span className="font-mono text-accent text-sm font-medium">{index}</span>
-    <span className="h-px w-10 bg-accent/60" />
+    <span className="font-mono text-sm font-medium" style={{ color }}>{index}</span>
+    <motion.span
+      initial={{ width: 0 }}
+      whileInView={{ width: 40 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+      className="h-px"
+      style={{ background: color, opacity: 0.7 }}
+    />
     <span className="font-mono text-xs tracking-[0.25em] uppercase text-zinc-500">
       {children}
     </span>

@@ -1,4 +1,4 @@
-import { MARQUEE_TAGS } from "@/data/content";
+import { MARQUEE_TAGS, NEONS } from "@/data/content";
 
 export const Marquee = () => {
   const row = [...MARQUEE_TAGS, ...MARQUEE_TAGS];
@@ -8,7 +8,7 @@ export const Marquee = () => {
         {row.map((tag, i) => (
           <div key={i} className="flex items-center shrink-0">
             <span className="font-mono text-sm uppercase tracking-[0.15em] text-zinc-400 px-6">{tag}</span>
-            <span className="text-accent">✦</span>
+            <span style={{ color: NEONS[i % NEONS.length] }}>✦</span>
           </div>
         ))}
       </div>
